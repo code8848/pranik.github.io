@@ -17,7 +17,7 @@ export const AI_VIDEO_YOUTUBE_ID = 'uyKbebrex1Y'; // YouTube Short (vertical 9:1
 export const HERO = 'Designing streets by day. Building tools, automations and stories by night.';
 
 // Titles shown under the logo as each set of lines lights up while scrolling.
-export const STORY = ['Tools and automations', 'Creative', 'Engineering and research'];
+export const STORY = ['I build tools.', 'I tell stories.', 'I design streets.'];
 
 // Tags: h = Tools (horizontal), d = Creative (diagonal), v = Engineering (vertical)
 export type Tag = 'h' | 'd' | 'v';
