@@ -12,7 +12,7 @@ export const INSTAGRAM_URL = 'https://www.instagram.com/bypranik';
 export const LETTERBOXD_URL = 'https://letterboxd.com/pranik/';
 
 // YouTube video id for the Creative section. Leave empty to show the placeholder.
-export const AI_VIDEO_YOUTUBE_ID = '';
+export const AI_VIDEO_YOUTUBE_ID = 'uyKbebrex1Y'; // YouTube Short (vertical 9:16)
 
 export const HERO = 'Designing streets by day. Building tools, automations and stories by night.';
 
