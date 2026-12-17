@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/(cv|CV)/?", "destination": "/#engineering", "permanent": true },
+    { "source": "/research/?", "destination": "/#engineering", "permanent": true },
+    { "source": "/projects/?", "destination": "/#projects", "permanent": true },
+    { "source": "/portfolio/:path*", "destination": "/#projects", "permanent": true },
+    { "source": "/about/?", "destination": "/#about", "permanent": true },
+    { "source": "/learn/?", "destination": "/", "permanent": true },
+    { "source": "/blog/:path*", "destination": "/#writing", "permanent": true },
+    { "source": "/newsletter/:path*", "destination": "/#writing", "permanent": true },
+    { "source": "/pe-exam-prep/:path*", "destination": "/#writing", "permanent": true },
+    { "source": "/HelloWorld/?", "destination": "/", "permanent": true },
+    { "source": "/categories/:path*", "destination": "/", "permanent": true },
+    { "source": "/tags/:path*", "destination": "/", "permanent": true },
+    { "source": "/year-archive/?", "destination": "/", "permanent": true },
+    { "source": "/sitemap/?", "destination": "/", "permanent": true }
+  ]
+}

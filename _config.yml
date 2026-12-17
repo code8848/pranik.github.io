@@ -180,6 +180,7 @@ include:
   - .htaccess
   - _pages
 exclude:
+  - site
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
