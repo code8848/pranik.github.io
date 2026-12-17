@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import {
   HERO, STORY, PROJECTS, TIMELINE, BLOG_INTRO, SOCIALS, EMAIL,
-  SUBSTACK_URL, SUBSTACK_FEED, GEORAMIC_URL, SCHOLAR_URL, INSTAGRAM_URL, LETTERBOXD_URL, AI_VIDEO_YOUTUBE_ID,
+  SUBSTACK_URL, SUBSTACK_FEED, SUBSTACK_EMBED, GEORAMIC_URL, SCHOLAR_URL, INSTAGRAM_URL, LETTERBOXD_URL, AI_VIDEO_YOUTUBE_ID,
 } from '../data/site';
 import { getLatestPosts } from '../lib/substack';
 
@@ -152,6 +152,9 @@ const year = new Date().getFullYear();
               <span class="leading-normal text-mut2">New posts show up here automatically.</span>
             </a>
           )}
+        </div>
+        <div class="subscribe">
+          <iframe src={SUBSTACK_EMBED} title="Subscribe to Pranik's Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
         </div>
       </div>
     </section>

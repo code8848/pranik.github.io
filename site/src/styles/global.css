@@ -124,3 +124,11 @@ a:hover { color: var(--acc); }
   html { scroll-behavior: auto; }
   .mark > *, .titles h2, .post, body { transition: none; }
 }
+
+/* Substack signup form (Blog section) */
+.subscribe { width: 100%; max-width: 480px; }
+.subscribe iframe {
+  display: block; width: 100%; height: 320px;
+  border: 1px solid var(--cardb); border-radius: 16px; overflow: hidden;
+  background: #fff;
+}

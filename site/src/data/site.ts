@@ -3,6 +3,8 @@
 export const SUBSTACK_URL = 'https://substack.com/@pranikkoirala';
 // RSS feed for the Blog section. Fetched at build time.
 export const SUBSTACK_FEED = 'https://pranikkoirala.substack.com/feed';
+/** Substack's own signup form, shown in the Blog section. */
+export const SUBSTACK_EMBED = 'https://pranikkoirala.substack.com/embed';
 export const GEORAMIC_URL = 'https://georamic.com';
 export const EMAIL = 'hi@pranikkoirala.com';
 export const SCHOLAR_URL = 'https://scholar.google.com/citations?user=F_cwboMAAAAJ&hl=en&oi=ao';
